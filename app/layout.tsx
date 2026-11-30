@@ -18,14 +18,14 @@ if (
 
 export const metadata: Metadata = {
   ...(site ? { metadataBase: site, alternates: { canonical: "/" } } : {}),
-  title: "Studio — Landing page template design",
+  title: "Landing Page Template Design",
   description:
-    "A flexible landing page template design with editable sample copy and visual placeholders.",
+    "An editable landing page template with a media-led hero, interactive examples, and motion controls.",
   robots: { index: Boolean(site), follow: Boolean(site) },
   openGraph: {
     type: "website",
-    title: "Studio — Landing page template design",
-    description: "An editable landing page template design.",
+    title: "Landing Page Template Design",
+    description: "A cinematic, animated landing page template with editable sample content.",
     ...(site
       ? {
           url: site,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Studio — Landing page template design",
+    title: "Landing Page Template Design",
   },
 };
 
@@ -46,10 +46,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-    >
-      <body>{children}</body>
+    <html lang="en" data-theme="light" className="motion-paused" suppressHydrationWarning>
+      <body className="review">{children}</body>
     </html>
   );
 }
